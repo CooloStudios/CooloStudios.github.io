@@ -1,0 +1,4 @@
+# Shut In: VR staff badges
+# One badge code per line. You can write a note after a space.
+# Example (this one does nothing because of the # in front):
+# 1A2B-3C4D-5E6F example
